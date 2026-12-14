@@ -325,14 +325,14 @@
     {
       "id": "hevc",
       "name": "HEVC",
-      "pattern": "(?i)\b(hevc|x265|h[\s._-]?265)\b",
+      "pattern": "(?i)\\b(hevc|x265|h[\\s._-]?265)\\b",
       "groupId": "codec",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hevc.png"
     },
     {
       "id": "avc-h264",
       "name": "H.264 / AVC",
-      "pattern": "(?i)\b(avc|x264|h[\s._-]?264)\b",
+      "pattern": "(?i)\\b(avc|x264|h[\\s._-]?264)\\b",
       "groupId": "codec",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/avc-h264.png"
     },
