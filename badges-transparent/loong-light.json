@@ -3,56 +3,56 @@
     {
       "id": "8k-ultra-hd",
       "name": "8K Ultra HD",
-      "pattern": "(?i)\\b(4320p|8k)\\b",
+      "pattern": "(?i)\\b(?:8k|4320[pi])\\b",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/8k-ultra-hd.png"
     },
     {
       "id": "4k-ultra-hd",
       "name": "4K Ultra HD",
-      "pattern": "(?i)\\b(2160p|4k)\\b|\\b(uhd|ultra[ ._-]?hd)\\b(?![ ._-]*blu)",
+      "pattern": "(?i)^(?=.*(?:2160[pi]?|4k|uhd|ultra[\\s._-]?hd))(?!.*(?:1080[pi]?|720[pi]?|\\b8k\\b|4320[pi]?))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/4k-ultra-hd.png"
     },
     {
       "id": "ultra-hd-bluray",
       "name": "Ultra HD Blu-ray",
-      "pattern": "(?i)\\b(uhd|ultra[ ._-]?hd)[ ._-]?(blu[ ._-]?ray|bd)\\b|\\bblu[ ._-]?ray[ ._-]?(uhd|ultra[ ._-]?hd)\\b",
+      "pattern": "(?i)\\b(uhd|ultra[\\s._-]?hd)[\\s._-]*(blu[\\s._-]?ray|bluray|bd)\\b",
       "groupId": "disc",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/ultra-hd-bluray.png"
     },
     {
       "id": "blu-ray-disc",
       "name": "Blu-ray Disc",
-      "pattern": "(?i)\\bblu[ ._-]?ray\\b(?![ ._-]?(uhd|ultra))|\\b(bdmv|bd(25|50|66|100))\\b",
+      "pattern": "(?i)^(?!.*\\b(?:uhd|ultra[\\s._-]?hd)\\b).*?\\b(blu[\\s._-]?ray|bluray|bdrip|bdremux)\\b",
       "groupId": "disc",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/blu-ray-disc.png"
     },
     {
       "id": "1080p",
       "name": "1080p",
-      "pattern": "(?i)\\b(1080p|fhd|full[ ._-]?hd)\\b",
+      "pattern": "(?i)\\b(?:1080[pi]|1920x1080|fhd|full[ ._-]?hd)\\b",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/1080p.png"
     },
     {
       "id": "720p",
       "name": "720p",
-      "pattern": "(?i)\\b720p\\b",
+      "pattern": "(?i)\\b(?:720[pi]|1280x720)\\b",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/720p.png"
     },
     {
       "id": "remux",
       "name": "REMUX",
-      "pattern": "(?i)\\bremux\\b",
+      "pattern": "(?i)\\b(?:bd|br|uhd)?remux\\b",
       "groupId": "remux",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/remux.png"
     },
     {
       "id": "web-dl",
       "name": "WEB-DL",
-      "pattern": "(?i)\\bweb[ ._-]?dl\\b",
+      "pattern": "(?i)\\b(?:web[-_. ]?dl|webdl)\\b|(?<![a-z0-9])web(?=[\\s._-]+(?:h[\\s._-]?26[45]|x26[45]|hevc|avc|av1|vp9|ddp|dd\\+?|e?ac-?3|aac|opus|flac|atmos|dv|dovi|hdr|sdr|\\d{3,4}p)\\b)|(?<=\\d{3,4}[pi][\\s._-])web(?![-_. ]?(?:rip|dl)\\b)\\b",
       "groupId": "web-dl",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/web-dl.png"
     },
@@ -73,21 +73,21 @@
     {
       "id": "dolby-vision",
       "name": "Dolby Vision",
-      "pattern": "(?i)\\b(dolby[ ._-]?vision|dovi|dv)\\b",
+      "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b",
       "groupId": "hdr",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dolby-vision.png"
     },
     {
       "id": "hdr10-plus",
       "name": "HDR10+",
-      "pattern": "(?i)\\bhdr[ ._-]?10\\s*(\\+|plus\\b|p\\b)",
+      "pattern": "(?i)^(?=.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
       "groupId": "hdr",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hdr10-plus.png"
     },
     {
       "id": "hdr10",
       "name": "HDR10",
-      "pattern": "(?i)\\bhdr[ ._-]?10\\b(?!\\s*(\\+|plus))|\\bhdr\\b(?![ ._-]?(10|vivid))",
+      "pattern": "(?i)^(?=.*(?:hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b))(?!.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
       "groupId": "hdr",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hdr10.png"
     },
@@ -101,21 +101,21 @@
     {
       "id": "hlg",
       "name": "HLG",
-      "pattern": "(?i)\\bhlg\\b",
+      "pattern": "(?i)^(?=.*\\bhlg\\b)(?!.*hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b))(?!.*hdr[\\s._-]?10(?![\\s._-]?bits?\\b))(?!.*\\bhdr\\b)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
       "groupId": "hdr",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hlg.png"
     },
     {
       "id": "sdr",
       "name": "SDR",
-      "pattern": "(?i)\\bsdr\\b",
+      "pattern": "(?i)^(?=.*\\bsdr\\b)(?!.*(?:hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b)|hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b|\\bhlg\\b))(?!.*(?:\\b10[\\s._-]?bits?\\b|\\bhi10p?\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
       "groupId": "hdr",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/sdr.png"
     },
     {
       "id": "imax-enhanced",
       "name": "IMAX Enhanced",
-      "pattern": "(?i)\\bimax\\b",
+      "pattern": "(?i)\\bimax[\\s._-]*(?:enhanced|ed)\\b",
       "groupId": "imax",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/imax-enhanced.png"
     },
@@ -129,21 +129,21 @@
     {
       "id": "dolby-truehd",
       "name": "Dolby TrueHD",
-      "pattern": "(?i)\\btrue[ ._-]?hd\\b",
+      "pattern": "(?i)\\b(?:truehd|true[ ._-]*hd|dolby[ ._-]*truehd)\\b",
       "groupId": "truehd",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dolby-truehd.png"
     },
     {
       "id": "dolby-digital-plus",
       "name": "Dolby Digital Plus",
-      "pattern": "(?i)\\b(ddp|eac3|e-ac-3)\\b|\\bddp(?=\\d)|\\bdd\\+|\\bdolby[ ._-]?digital[ ._-]?plus\\b",
+      "pattern": "(?i)\\b(ddp[\\s._-]*[0-9][\\s._-]*[0-9]|ddp|dd\\+|dolby[\\s._-]*digital[\\s._-]*plus|e-?ac-?3)(?![a-z])",
       "groupId": "dolby-digital",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dolby-digital-plus.png"
     },
     {
       "id": "dolby-digital",
       "name": "Dolby Digital",
-      "pattern": "(?i)\\b(ac3|ac-3)\\b|\\bdd\\b(?!\\s*\\+)|\\bdd(?=\\d)|\\bdolby[ ._-]?digital\\b(?![ ._-]?plus)",
+      "pattern": "(?i)\\b(dd[\\s._-]*\\d(?:[\\s._-]*\\d){1,2}|dd|dolby[\\s._-]*digital|ac-?3)(?![\\s._-]*(?:plus|\\+|p)|[a-z])",
       "groupId": "dolby-digital",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dolby-digital.png"
     },
@@ -164,14 +164,14 @@
     {
       "id": "dts-hd-ma",
       "name": "DTS-HD MA",
-      "pattern": "(?i)\\bdts[ ._-]?hd[ ._-]?(ma|master[ ._-]?audio)\\b|\\bdts[ ._-]?ma\\b",
+      "pattern": "(?i)\\bdts[ ._-]?(?:hd[ ._-]?)?(?:ma|master[ ._-]?audio)(?![a-z])",
       "groupId": "dts",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dts-hd-ma.png"
     },
     {
       "id": "dts",
       "name": "DTS",
-      "pattern": "(?i)\\bdts\\b(?![ .:_-]?(x|hd|ma))|\\bdts(?=\\d)",
+      "pattern": "(?i)^(?=.*\\bdts(?![a-z]))(?!.*\\bdts[-_. ]?es(?![a-z]))(?!.*\\bdts[-_. ]?hd(?![a-z]))(?!.*\\bdts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)(?![a-z]))(?!.*\\bdts[-_.: ]?x(?![a-z]))",
       "groupId": "dts",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/dts.png"
     },
@@ -192,56 +192,56 @@
     {
       "id": "flac",
       "name": "FLAC",
-      "pattern": "(?i)\\bflac\\b",
+      "pattern": "(?i)\\bflac(?![a-z])",
       "groupId": "flac",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/flac.png"
     },
     {
       "id": "aac",
       "name": "AAC",
-      "pattern": "(?i)\\baac\\b|\\baac(?=\\d)",
+      "pattern": "(?i)^(?=.*\\b(?:aac|qaac)\\b)(?!.*(?:\\batmos\\b|\\btrue[\\s._-]?hd\\b|(?:\\bddp|\\bdd\\+|\\beac-?3|\\be-?ac-?3)|\\b(?:dd[25][. ][01]|ac-?3)\\b|\\bdts[-_.: ]?x\\b|\\bdts[-_. ]?(?:hd[-_. ]?)?ma\\b|\\bdts[-_. ]?hd\\b|\\bdts[-_. ]?es\\b|\\bdts\\b|\\bflac\\b|\\bopus\\b))",
       "groupId": "aac",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/aac.png"
     },
     {
       "id": "lpcm",
       "name": "LPCM",
-      "pattern": "(?i)\\b(lpcm|pcm)\\b",
+      "pattern": "(?i)\\bl?pcm(?![a-z])",
       "groupId": "lpcm",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/lpcm.png"
     },
     {
       "id": "netflix",
       "name": "Netflix",
-      "pattern": "(?i)\\b(netflix|nf)\\b",
+      "pattern": "(?i)\\bnflx\\b|(?<![a-z0-9])(?:nf)(?=[\\s._-]+web)|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:netflix)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/netflix.png"
     },
     {
       "id": "disney-plus",
       "name": "Disney+",
-      "pattern": "(?i)\\b(dsnp|dsny|disney)\\b|\\bdisney\\+",
+      "pattern": "(?i)\\b(?:dsnp|dsny)\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\bdisney(?:\\+|[\\s._-]?plus\\b)",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/disney-plus.png"
     },
     {
       "id": "apple-tv-plus",
       "name": "Apple TV+",
-      "pattern": "(?i)\\b(atvp|apple[ ._-]?tv)\\b|\\batv\\+",
+      "pattern": "(?i)\\batvp\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:appletv|apple[\\s._-]?tv)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/apple-tv-plus.png"
     },
     {
       "id": "prime-video",
       "name": "Prime Video",
-      "pattern": "(?i)\\b(amzn|amazon|prime[ ._-]?video)\\b",
+      "pattern": "(?i)\\bamzn\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:amazon|primevideo|prime[\\s._-]?video)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/prime-video.png"
     },
     {
       "id": "hbo-max",
       "name": "HBO Max",
-      "pattern": "(?i)\\b(hmax|hbo[ ._-]?max)\\b",
+      "pattern": "(?i)\\b(?:hmax|hbomax)\\b|(?<![a-z0-9])(?:max)(?=[\\s._-]+web)|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:hbo[\\s._-]?max)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hbo-max.png"
     },
@@ -262,21 +262,21 @@
     {
       "id": "paramount-plus",
       "name": "Paramount+",
-      "pattern": "(?i)\\b(pmtp|paramount)\\b|\\bparamount\\+",
+      "pattern": "(?i)\\b(?:pmtp|pamp)\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\bparamount(?:\\+|[\\s._-]?plus\\b)",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/paramount-plus.png"
     },
     {
       "id": "peacock",
       "name": "Peacock",
-      "pattern": "(?i)\\b(pcok|peacock)\\b",
+      "pattern": "(?i)\\bpcok\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:peacock)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/peacock.png"
     },
     {
       "id": "youtube",
       "name": "YouTube",
-      "pattern": "(?i)\\b(youtube|yt)\\b",
+      "pattern": "(?i)\\bytred\\b|(?:\\b(?:19|20)\\d{2}\\b|\\b\\d{3,4}[pi]\\b|\\bs\\d{1,2}(?:e\\d{1,4})?\\b|\\b4k\\b).*?\\b(?:youtube)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/youtube.png"
     },
@@ -290,7 +290,7 @@
     {
       "id": "iqiyi",
       "name": "iQIYI",
-      "pattern": "(?i)\\biqiyi\\b|爱奇艺",
+      "pattern": "(?i)\\biqiyi\\b|(?<![a-z0-9])(?:iq)(?=[\\s._-]+web)|爱奇艺",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/iqiyi.png"
     },
@@ -325,14 +325,14 @@
     {
       "id": "hevc",
       "name": "HEVC",
-      "pattern": "(?i)\\b(hevc|x265|h\\.?265)\\b",
+      "pattern": "(?i)\b(hevc|x265|h[\s._-]?265)\b",
       "groupId": "codec",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/hevc.png"
     },
     {
       "id": "avc-h264",
       "name": "H.264 / AVC",
-      "pattern": "(?i)\\b(avc|x264|h\\.?264)\\b",
+      "pattern": "(?i)\b(avc|x264|h[\s._-]?264)\b",
       "groupId": "codec",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/avc-h264.png"
     },
@@ -346,28 +346,28 @@
     {
       "id": "10-bit",
       "name": "10-BIT",
-      "pattern": "(?i)\\b(10[ ._-]?bit|hi10p|main10)\\b",
+      "pattern": "(?i)^(?=.*(?:\\b10[\\s._-]?bits?\\b|\\bhi10p?\\b))(?!.*(?:hdr[\\s._-]?10[\\s._-]?(?:\\+|(?:plus|p)\\b)|hdr[\\s._-]?10(?![\\s._-]?bits?\\b)|\\bhdr\\b|\\bhlg\\b))(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)(?:[\\s._-]?p(?:rofile)?[\\s._-]?[4-9])?\\b)",
       "groupId": "spec",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/10-bit.png"
     },
     {
       "id": "7-1-4",
       "name": "7.1.4",
-      "pattern": "(?i)(^|[^0-9])7\\.1\\.4\\b",
+      "pattern": "(?i)(?:^|[^0-9])7[ ._-]1[ ._-]4(?![0-9])",
       "groupId": "channels",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/7-1-4.png"
     },
     {
       "id": "7-1",
       "name": "7.1",
-      "pattern": "(?i)(^|[^0-9])7\\.1\\b(?!\\.\\d)",
+      "pattern": "(?i)(?:^|[^0-9])7[ ._-]1\\b(?!\\.\\d)",
       "groupId": "channels",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/7-1.png"
     },
     {
       "id": "5-1",
       "name": "5.1",
-      "pattern": "(?i)(^|[^0-9])5\\.1\\b(?!\\.\\d)",
+      "pattern": "(?i)^(?=.*(?:(?:^|[^0-9])5[ ._-]1(?![0-9])|\\b6ch\\b))(?!.*(?:(?:^|[^0-9])[78][ ._-]1(?![0-9])|\\b8ch\\b))(?!.*(?:(?:^|[^0-9])6[ ._-]1(?![0-9])|\\b7ch\\b))",
       "groupId": "channels",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent/light-pack/5-1.png"
     },
