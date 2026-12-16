@@ -3,14 +3,14 @@
     {
       "id": "8k-ultra-hd",
       "name": "8K Ultra HD",
-      "pattern": "(?i)(?:\\b4320[pi]?\\b|\\b8[ ._-]?k\\b|\\bfuhd\\b|(?:7680|8192)[ ._-x×]*4320)",
+      "pattern": "(?i)(?:\\b4320[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|\\b8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|\\bfuhd\\b|(?:7680|8192)[ ._-x×]*4320)",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/8k-ultra-hd.webp"
     },
     {
       "id": "4k-ultra-hd",
       "name": "4K Ultra HD",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:(?:\\b2160[pi]?\\b|\\b4k\\b|3840[ ._-x×]*2160|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]*blu))))(?![\\s\\S]*(?:\\b(?:4320[pi]?|8[ ._-]?k|fuhd)\\b))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:(?:\\b2160[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|\\b4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|3840[ ._-x×]*2160|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]*blu))))(?![\\s\\S]*(?:\\b(?:4320[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/4k-ultra-hd.webp"
     },
@@ -31,21 +31,21 @@
     {
       "id": "1440p",
       "name": "1440p",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b1440[pi]?\\b|2560[ ._-x×]*1440))(?![\\s\\S]*(?:\\b(?:4320[pi]?|2160[pi]?|8[ ._-]?k|4k|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b1440[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|2560[ ._-x×]*1440))(?![\\s\\S]*(?:\\b(?:(?:4320|2160)[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/1440p.webp"
     },
     {
       "id": "1080p",
       "name": "1080p",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b(1080[pi]?|fhd|full[ ._-]?hd)\\b|1920[ ._-x×]*1080))(?![\\s\\S]*(?:\\b(?:4320[pi]?|2160[pi]?|1440[pi]?|8[ ._-]?k|4k|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b1080[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|\\b(?:fhd|full[ ._-]?hd)\\b|1920[ ._-x×]*1080))(?![\\s\\S]*(?:\\b(?:(?:4320|2160|1440)[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/1080p.webp"
     },
     {
       "id": "720p",
       "name": "720p",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b720[pi]\\b|1280[ ._-x×]*720))(?![\\s\\S]*(?:\\b(?:4320[pi]?|2160[pi]?|1440[pi]?|1080[pi]?|8[ ._-]?k|4k|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b720[pi](?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|1280[ ._-x×]*720))(?![\\s\\S]*(?:\\b(?:(?:4320|2160|1440|1080)[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/720p.webp"
     },
@@ -80,14 +80,14 @@
     {
       "id": "480p",
       "name": "480p",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b480[pi]\\b|(?:720|640)[ ._-x×]*480))(?![\\s\\S]*(?:\\b(?:4320[pi]?|2160[pi]?|1440[pi]?|1080[pi]?|720[pi]?|576[pi]?|8[ ._-]?k|4k|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b480[pi](?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|(?:720|640)[ ._-x×]*480))(?![\\s\\S]*(?:\\b(?:(?:4320|2160|1440|1080|720|576)[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/480p.webp"
     },
     {
       "id": "576p",
       "name": "576p",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b576[pi]\\b|720[ ._-x×]*576))(?![\\s\\S]*(?:\\b(?:4320[pi]?|2160[pi]?|1440[pi]?|1080[pi]?|720[pi]?|8[ ._-]?k|4k|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b576[pi](?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?\\b|720[ ._-x×]*576))(?![\\s\\S]*(?:\\b(?:(?:4320|2160|1440|1080|720)[pi]?(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|8[ ._-]?k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|4k(?:23\\.976|23\\.98|24|25|29\\.97|30|50|59\\.94|60|119\\.88|120)?(?:fps|帧)?|fuhd)\\b|\\b(?:uhd|ultra[ ._-]?hd)\\b(?![ ._-]?(?:blu|bd)\\b)))",
       "groupId": "resolution",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/576p.webp"
     },
@@ -318,7 +318,7 @@
     {
       "id": "disney-plus",
       "name": "Disney+",
-      "pattern": "(?i)\\b(dsnp|dsny|disney)\\b|\\bdisney\\+|\\bdp[ ._-]+(web[ ._-]?dl|2160p|1080p)\\b",
+      "pattern": "(?i)\\b(dsnp|dsny|disney)\\b|\\bdisney\\+|\\bdp[ ._-]+(web[ ._-]?dl|2160p\\d*|1080p\\d*)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/disney-plus.webp"
     },
@@ -346,7 +346,7 @@
     {
       "id": "max",
       "name": "Max",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\bmax[ ._-]+(web[ ._-]?dl|webrip|web|2160p|1080p|720p)\\b|\\b(web[ ._-]?dl|webrip|web)[ ._-]+max\\b))(?![\\s\\S]*(?:\\bhbo\\b))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\bmax[ ._-]+(web[ ._-]?dl|webrip|web|2160p\\d*|1080p\\d*|720p\\d*)\\b|\\b(web[ ._-]?dl|webrip|web)[ ._-]+max\\b))(?![\\s\\S]*(?:\\bhbo\\b))",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/max.webp"
     },
@@ -423,7 +423,7 @@
     {
       "id": "crunchyroll",
       "name": "Crunchyroll",
-      "pattern": "(?i)\\bcrunchyroll\\b|\\bcr[ ._-]+(web[ ._-]?dl|2160p|1080p|720p)\\b",
+      "pattern": "(?i)\\bcrunchyroll\\b|\\bcr[ ._-]+(web[ ._-]?dl|2160p\\d*|1080p\\d*|720p\\d*)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/crunchyroll.webp"
     },
@@ -444,7 +444,7 @@
     {
       "id": "itunes",
       "name": "iTunes",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\bitunes\\b|\\bit[ ._-]+(web[ ._-]?dl|2160p|1080p)\\b))(?![\\s\\S]*(?:\\b(?:atvp|appletv|apple[ ._-]?tv)\\b|\\batv\\+))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\bitunes\\b|\\bit[ ._-]+(web[ ._-]?dl|2160p\\d*|1080p\\d*)\\b))(?![\\s\\S]*(?:\\b(?:atvp|appletv|apple[ ._-]?tv)\\b|\\batv\\+))",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/itunes.webp"
     },
@@ -514,7 +514,7 @@
     {
       "id": "mytv-super",
       "name": "myTV SUPER",
-      "pattern": "(?i)\\bmytv[ ._-]?super\\b|\\btvb[ ._-]+(web[ ._-]?dl|1080p|720p)\\b",
+      "pattern": "(?i)\\bmytv[ ._-]?super\\b|\\btvb[ ._-]+(web[ ._-]?dl|1080p\\d*|720p\\d*)\\b",
       "groupId": "streaming",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/mytv-super.webp"
     },
@@ -654,28 +654,28 @@
     {
       "id": "120fps",
       "name": "120 FPS",
-      "pattern": "(?i)\\b119\\.88[ ._-]?fps\\b|\\b120(?:\\.0+)?[ ._-]?fps\\b|\\b120p\\b|120帧|\\b(?:2160|1080|720)p?[ ._-]120(?:p|fps)?\\b",
+      "pattern": "(?i)\\b119\\.88[ ._-]?fps\\b|\\b120(?:\\.0+)?[ ._-]?fps\\b|\\b120p\\b|120帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?(?:119\\.88|120)(?:p|fps|帧)?\\b|\\b[48]k(?:119\\.88|120)(?:fps|帧)?\\b",
       "groupId": "fps",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/120fps.webp"
     },
     {
       "id": "60fps",
       "name": "60 FPS",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b59\\.94[ ._-]?fps\\b|\\b60(?:\\.0+)?[ ._-]?fps\\b|\\b60p\\b|60帧|\\b(?:2160|1080|720)p?[ ._-]60(?:p|fps)?\\b))(?![\\s\\S]*(?:\\b(?:119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b120p\\b|120帧))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b59\\.94[ ._-]?fps\\b|\\b60(?:\\.0+)?[ ._-]?fps\\b|\\b60p\\b|60帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?(?:59\\.94|60)(?:p|fps|帧)?\\b|\\b[48]k(?:59\\.94|60)(?:fps|帧)?\\b))(?![\\s\\S]*(?:\\b(?:119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b120p\\b|120帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?(?:119\\.88|120)(?:p|fps|帧)?\\b|\\b[48]k(?:119\\.88|120)(?:fps|帧)?\\b))",
       "groupId": "fps",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/60fps.webp"
     },
     {
       "id": "50fps",
       "name": "50 FPS",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b50(?:\\.0+)?[ ._-]?fps\\b|\\b50p\\b|50帧))(?![\\s\\S]*(?:\\b(?:59\\.94|60(?:\\.0+)?|119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b(?:60|120)p\\b|(?:60|120)帧))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:\\b50(?:\\.0+)?[ ._-]?fps\\b|\\b50p\\b|50帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?50(?:p|fps|帧)?\\b|\\b[48]k50(?:fps|帧)?\\b))(?![\\s\\S]*(?:\\b(?:59\\.94|60(?:\\.0+)?|119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b(?:60|120)p\\b|(?:60|120)帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?(?:59\\.94|60|119\\.88|120)(?:p|fps|帧)?\\b|\\b[48]k(?:59\\.94|60|119\\.88|120)(?:fps|帧)?\\b))",
       "groupId": "fps",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/50fps.webp"
     },
     {
       "id": "hfr",
       "name": "高帧率",
-      "pattern": "(?i)^(?=[\\s\\S]*(?:高帧率|高幀率|\\bhfr\\b))(?![\\s\\S]*(?:\\b(?:50|59\\.94|60(?:\\.0+)?|119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b(?:50|60|120)p\\b|(?:50|60|120)帧))",
+      "pattern": "(?i)^(?=[\\s\\S]*(?:高帧率|高幀率|\\bhfr\\b))(?![\\s\\S]*(?:\\b(?:50|59\\.94|60(?:\\.0+)?|119\\.88|120(?:\\.0+)?)[ ._-]?fps\\b|\\b(?:50|60|120)p\\b|(?:50|60|120)帧|\\b(?:4320|2160|1440|1080|720|576|480)[pi]?[ ._-]?(?:50|59\\.94|60|119\\.88|120)(?:p|fps|帧)?\\b|\\b[48]k(?:50|59\\.94|60|119\\.88|120)(?:fps|帧)?\\b))",
       "groupId": "fps",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/hfr.webp"
     },
@@ -738,7 +738,7 @@
     {
       "id": "hq",
       "name": "高码率",
-      "pattern": "(?i)高码率|高碼率|\\bhq[ ._-]+(web[ ._-]?dl|2160p|1080p)\\b",
+      "pattern": "(?i)高码率|高碼率|\\bhq[ ._-]+(web[ ._-]?dl|2160p\\d*|1080p\\d*)\\b",
       "groupId": "hq",
       "imageURL": "https://gh-proxy.com/github.com/loongkc/loongBudges/blob/main/badges-transparent-v4/pack-dark-webp/hq.webp"
     },
